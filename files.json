@@ -19,6 +19,15 @@
       "ext": "PNG",
       "url": "files/Moonlit%20Hooded%20Noir.png",
       "c": "#8a7bff"
+    },
+    {
+      "name": "تحقیق استانداردهای طراحی سایت",
+      "desc": "",
+      "cat": "عمومی",
+      "size": "581 KB",
+      "ext": "PDF",
+      "url": "files/%D8%AA%D8%AD%D9%82%DB%8C%D9%82-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%D8%AF%D9%87%D8%A7%DB%8C-%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C-%D8%B3%D8%A7%DB%8C%D8%AA.pdf",
+      "c": "#ffb347"
     }
   ]
 }
